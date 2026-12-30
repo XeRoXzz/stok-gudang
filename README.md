@@ -72,20 +72,20 @@ kamus:
 
 algoritma : 
 
- input(namaBarang)
- input(stokAwal)
+ 
+	input(namaBarang)
+ 	input(stokAwal)
 
- barangMasuk = 0
- barangKeluar = 0
- pilihan = 0
+ 	barangMasuk = 0
+ 	barangKeluar = 0
+ 	pilihan = 0
 
- while pilihan != 4 DO
-
-    tampilkan "MENU GUDANG"
-    tampilkan "1. Barang Masuk"
-    tampilkan "2. Barang Keluar"
-    tampilkan "3. Lihat Stok"
-    tampilkan "4. Keluar"
+ 	while pilihan != 4 DO
+    	tampilkan "MENU GUDANG"
+    	tampilkan "1. Barang Masuk"
+    	tampilkan "2. Barang Keluar"
+    	tampilkan "3. Lihat Stok"
+    	tampilkan "4. Keluar"
 
     input(pilihan)
 
